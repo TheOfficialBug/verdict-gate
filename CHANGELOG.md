@@ -3,9 +3,9 @@
 All notable changes to `verdict-gate`. Versions follow [semantic versioning](https://semver.org); while the version
 is 0.x, minor versions may change the public API.
 
-## Unreleased (0.3.0)
+## 0.3.0 (2026-11-18)
 
-Not yet on PyPI. Source of truth moved to [TheOfficialBug/verdict-gate](https://github.com/TheOfficialBug/verdict-gate).
+Source of truth moved to [TheOfficialBug/verdict-gate](https://github.com/TheOfficialBug/verdict-gate).
 
 ### Changed (breaking)
 - Import package renamed `verdict` → `verdict_gate`; command renamed `verdict` → `verdict-gate` (alias `vgate`).

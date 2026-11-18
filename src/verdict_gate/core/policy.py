@@ -94,7 +94,7 @@ class _PolicyBase(_Cfg):
 
 
 class EvidenceGateCfg(_Cfg):
-    """Minimum evidence before a sequential decision (v4, 2026-11-13; unreleased). With a near-deterministic agent
+    """Minimum evidence before a sequential decision (v4, 2026-11-13; released in 0.3.0). With a near-deterministic agent
     the run-to-run floor F_noise(n) is 0 and the Bayesian bootstrap gives P = 1.00 from a single discordant pair, so
     v3 could decide on the first block of 8. min_n: no terminal decision (pass, futility, harm, cost harm,
     curtailment) before n ≥ min_n, unless n = max_n. min_discordant: PASS and the posterior harm rule (2a) also need at

@@ -1,6 +1,6 @@
 [project]
 name = "verdict-gate"
-version = "0.3.0.dev0"
+version = "0.3.0"
 description = "Evidence-governed keep/reject decisions for changes to LLM agents (research preview)"
 readme = "README.md"
 license = "Apache-2.0"

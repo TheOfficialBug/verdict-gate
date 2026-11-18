@@ -125,7 +125,7 @@ state); past human-approved answers as references; human ratings; an LLM judge *
 | `moderate` | Sequential paired comparison against the noise floor (default) |
 | `strict` | Stronger evidence beyond the floor |
 | `fixed_repeat` | Fixed number of repeats, no early stopping |
-| `moderate_v4` | *Unreleased in 0.2.0.* `moderate` plus an evidence gate (no decision before 32 tasks and 6 disagreeing tasks; up to 120 tasks). Fixes a failure with near-deterministic agents ([methodology](docs/methodology.md#evidence-gate)) |
+| `moderate_v4` | New in 0.3.0. `moderate` plus an evidence gate (no decision before 32 tasks and 6 disagreeing tasks; up to 120 tasks). Fixes a failure with near-deterministic agents ([methodology](docs/methodology.md#evidence-gate)) |
 
 Your own policy is a YAML file. Version it, hash it, and do not change it after seeing candidate results.
 

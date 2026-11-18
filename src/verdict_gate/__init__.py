@@ -8,5 +8,5 @@ from Python, `next_batch` runs a sequential comparison in batches.
 
 from verdict_gate.core.replay import NextBatch, next_batch
 
-__version__ = "0.3.0.dev0"
+__version__ = "0.3.0"
 __all__ = ["NextBatch", "__version__", "next_batch"]
